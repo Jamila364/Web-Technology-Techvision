@@ -43,15 +43,4 @@ HTML5, CSS3 (Grid, Flexbox, custom properties) and plain JavaScript.
 | `images/` | Logo and home page banner |
 | `documents/schedule.pdf` | Printable event schedule |
 
-## Run it
 
-Open `index.html` in any web browser. No installation or server is needed.
-
-## Publish it
-
-The site is static, so it can be hosted for free on GitHub Pages. In your GitHub repository open **Settings, Pages**, choose the `main` branch and the root folder, and save. The site address appears on that page after a minute or two.
-
-## Notes
-
-- The registration form only shows a confirmation message. It does not save or send any data.
-- Contact details such as the phone number are sample values and should be replaced before the site goes public.
